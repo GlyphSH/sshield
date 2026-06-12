@@ -1,0 +1,7 @@
+# A fairly typical neglected sshd_config
+Port 22
+PermitRootLogin prohibit-password
+PasswordAuthentication yes
+X11Forwarding yes
+MaxAuthTries 6
+Ciphers aes256-ctr,aes128-cbc
